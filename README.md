@@ -31,6 +31,7 @@ Machine_Learning/
         job2_train_predict_calendar_lag.py         Experiment B: calendar + demand history
 Results_Visualization/
     CISC-525 -Group-3-Final-Dashboard.pbix         Power BI dashboard (3 pages)
+    CISC-525-Group-3-Final-Dashboard.pdf           Static Full Dashboard Demo (PDF Export)
 README.md
 ```
 
